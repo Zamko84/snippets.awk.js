@@ -1,0 +1,1 @@
+'$NF == "true" || $(NF-1) == "true" || /Enabled.*[Tt]rue/'
